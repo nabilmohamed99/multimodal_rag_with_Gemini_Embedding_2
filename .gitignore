@@ -1,6 +1,8 @@
 # Environment & secrets
 .env
 
+*.pdf
+
 # Python
 __pycache__/
 *.py[cod]

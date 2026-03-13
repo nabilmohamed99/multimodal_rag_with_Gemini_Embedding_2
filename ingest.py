@@ -23,7 +23,7 @@ load_dotenv()
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
 PINECONE_API_KEY = os.getenv("PINECONE_API_KEY")
 INDEX_NAME = os.getenv("PINECONE_INDEX", "manual-rag")
-PDF_PATH = os.getenv("PDF_PATH", "manual/Documents/docc_vocum.pdf")
+PDF_PATH = os.getenv("PDF_PATH", "Dostoievski-nuits.pdf")
 PAGES_CACHE_DIR = Path("pages_cache")
 EMBED_MODEL = "gemini-embedding-2-preview"
 EMBED_DIM = 1536
@@ -128,7 +128,7 @@ def main():
             },
         })
 
-        print(f"✓ embedded ({len(embedding)} dims)")
+        print(f"embedded ({len(embedding)} dims)")
 
     doc.close()
 
